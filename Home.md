@@ -21,4 +21,9 @@ Game list:
 
 [Informações Brawl stars](https://brawlstars.fandom.com/pt/wiki/P%C3%A1gina_principal)
 
+[Informações Fortnite]( https://fortnite.fandom.com/pt-br/wiki/Fortnite_Wiki)
+
+[Informações Roblox](https://en.wikipedia.org/wiki/Roblox)
+
+[Informações Doki doki](https://pt.wikipedia.org/wiki/Doki_Doki_Literature_Club%21)
 
