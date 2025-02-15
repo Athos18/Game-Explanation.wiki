@@ -17,4 +17,8 @@ Game list:
 
 [Informações Undertale](https://underwiki.fandom.com/pt-br/wiki/Wiki_Undertale)
 
+[Informações Minecraft](https://pt.minecraft.wiki/)
+
+[Informações Brawl stars](https://brawlstars.fandom.com/pt/wiki/P%C3%A1gina_principal)
+
 
